@@ -8,6 +8,12 @@ Kendi bilgisayarından başka bir bilgisayarın ekranını görür, faresini ve 
 
 > **Önce bunu oku:** ID'ni bilen kişi onay sormadan bilgisayarına girer. ID'ni yalnız tanıdığın ve güvendiğin kişiye gönder. Bankadan ya da destek ekibinden aradığını söyleyen kimseye verme.
 
+## Ekran görüntüsü
+
+Üstte kendi ID'n, altta bağlanacağın bilgisayarın ID'sini yazdığın kutu var. Resimdeki ID örnektir.
+
+<img src="resim/cbks-pencere.png" alt="CBKS penceresi: geçici ID ve bağlanma kutusu" width="640">
+
 ## Kullanım
 
 1. Zip'i iki bilgisayara da indir. Sağ tıkla, **Tümünü ayıkla** de, `CBKS-1.8.exe` dosyasını aç.
@@ -37,6 +43,10 @@ AnyDesk ve TeamViewer kendi sahiplerinin markalarıdır, bu programla ilgileri y
 # English
 
 CBKS is a free remote desktop program for Windows. No installation, no account, no payment, no time limit. The interface is in Turkish; button names are translated below.
+
+<img src="resim/cbks-pencere.png" alt="CBKS window: your temporary ID at the top, the box for the other computer's ID at the bottom" width="640">
+
+*The ID in the picture is a placeholder.*
 
 **[⬇️ Download the latest version](../../releases/latest)**
 
